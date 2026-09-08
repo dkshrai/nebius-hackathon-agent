@@ -1,3 +1,4 @@
+from duckduckgo_search import DDGS
 import os
 import json
 import subprocess
